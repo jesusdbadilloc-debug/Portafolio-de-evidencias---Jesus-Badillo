@@ -1,0 +1,86 @@
+{
+  "vm": [
+    {
+      "name": "web-server",
+      "os": "Ubuntu 24.04",
+      "cpu": "2",
+      "ram": "4",
+      "disk": "30",
+      "ssh": "restricted",
+      "web": true,
+      "id": "mxdpkyonm0g9w6",
+      "status": "En ejecución"
+    }
+  ],
+  "apps": [
+    {
+      "name": "portal-empresa",
+      "runtime": "Node.js",
+      "version": "1.0.0",
+      "https": true,
+      "id": "mxdpom3gndy98o",
+      "status": "Disponible"
+    }
+  ],
+  "users": [
+    {
+      "name": "Luis Miguel Sánchez",
+      "email": "luismi@fantastic4.com.mx",
+      "license": "Business Basic",
+      "id": "mxdpzhtjkwbxy6",
+      "mfa": true
+    }
+  ],
+  "answers": {},
+  "tickets": {
+    "0": true,
+    "1": true,
+    "2": true
+  },
+  "logs": [
+    {
+      "time": "7/12/2026, 14:25:53",
+      "msg": "Ticket resuelto: Cuenta sin protección"
+    },
+    {
+      "time": "7/12/2026, 14:25:47",
+      "msg": "user-mfa · Luis Miguel Sánchez"
+    },
+    {
+      "time": "7/12/2026, 14:25:33",
+      "msg": "Usuario creado: Luis Miguel Sánchez"
+    },
+    {
+      "time": "7/12/2026, 14:17:15",
+      "msg": "Ticket resuelto: Aplicación sin desplegar"
+    },
+    {
+      "time": "7/12/2026, 14:17:06",
+      "msg": "Despliegue simulado: portal-empresa"
+    },
+    {
+      "time": "7/12/2026, 14:14:54",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "7/12/2026, 14:14:49",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 14:14:48",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 14:14:48",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 14:14:42",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 14:14:15",
+      "msg": "Instancia creada: web-server"
+    }
+  ]
+}

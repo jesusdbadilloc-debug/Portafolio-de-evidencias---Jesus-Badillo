@@ -1,0 +1,1 @@
+La guía en formato PDF, contiene un resumen de los pasos de las prácticas 1-8 del laboratorio.
